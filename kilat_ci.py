@@ -28,20 +28,23 @@ ENTITAS = re.compile(
     r"|spacex|amazon|aws|xai|grok|mistral|deepseek|tiktok|bytedance|samsung|intel|amd|github|linux|android"
     r"|iphone|windows|youtube|whatsapp|instagram|cursor|hugging ?face|perplexity|tsmc|qualcomm|arm"
     r"|playstation|ps5|ps6|xbox|nintendo|switch 2|steam|valve|geforce|rtx|gta|rockstar|epic games|ubisoft"
-    r"|unreal|capcom|sony)\b", re.I)
+    r"|unreal|capcom|sony|mcp|hermes|openhands|openclaw|deerflow|cline|langchain|cloudflare|robotics?)\b", re.I)
 PERISTIWA = re.compile(
     r"\b(launch\w*|releas\w*|unveil\w*|announc\w*|introduc\w*|debut\w*|acquir\w*|acquisition|buys?|bought"
     r"|raises?|raised|funding|valuation|ipo|layoffs?|lays off|cuts? \d|breach\w*|hack\w*|leak\w*|outage"
     r"|down for|bans?|banned|lawsuit|sues?|sued|fined?|antitrust|recall\w*|shut\w* down|open[- ]sourc\w*"
-    r"|new model|gpt-?\d|agent|rolls? out|trailer|release date|delay\w*|revealed?)\b", re.I)
+    r"|new model|gpt-?\d|agent|rolls? out|trailer|release date|delay\w*|revealed?|cve-\d+|malware"
+    r"|zero[- ]day|feature\w*|changelog|skills?)\b", re.I)
 
 
 def penting(i: dict) -> bool:
-    if i.get("resmi"):  # pengumuman langsung dari lab AI selalu dikirim
+    j = i.get("judul") or ""
+    if i.get("resmi"):  # pengumuman langsung dari lab AI & rilis utama harness selalu dikirim (kecuali nightly/alpha/rc)
+        if re.search(r"\b(nightly|canary|alpha|dev\d+|rc\.?\d+)\b", j, re.I):
+            return False
         return True
     if i.get("sumber") == "Hacker News":
         return (i.get("skor") or 0) >= SKOR_HN
-    j = i.get("judul") or ""
     return bool(ENTITAS.search(j) and PERISTIWA.search(j))
 
 

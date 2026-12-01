@@ -144,6 +144,14 @@ FEED_BERITA = {
     "The Verge Games": "https://www.theverge.com/rss/games/index.xml",
     "IGN": "https://feeds.ign.com/ign/all",
     "Eurogamer": "https://www.eurogamer.net/feed",
+    # Sumber hasil pindai 6 akun TikTok referensi & AI/Cyber/Robotics (Veldan 2026-12-01).
+    "Simon Willison (AI/LLM)": "https://simonwillison.net/atom/everything/",
+    "GitHub Blog": "https://github.blog/feed/",
+    "Cloudflare Blog": "https://blog.cloudflare.com/rss/",
+    "The Hacker News (Cyber)": "https://feeds.feedburner.com/TheHackersNews",
+    "BleepingComputer": "https://www.bleepingcomputer.com/feed/",
+    "IEEE Spectrum Robotics": "https://spectrum.ieee.org/feeds/topic/robotics.rss",
+    "MarkTechPost (AI)": "https://www.marktechpost.com/feed/",
 }
 
 # Judul RSS sering membawa sisa markup dan entitas HTML (&amp;#8217;).
@@ -229,6 +237,16 @@ FEED_RESMI = {
     "Google DeepMind": "https://deepmind.google/blog/rss.xml",
     "Google AI": "https://blog.google/technology/ai/rss/",
     "NVIDIA": "https://blogs.nvidia.com/feed/",
+    "Hugging Face": "https://huggingface.co/blog/feed.xml",
+    # Rilis fitur AI CLI & open-source AI harness (Veldan 2026-12-01).
+    "Claude Code": "https://github.com/anthropics/claude-code/releases.atom",
+    "Codex CLI": "https://github.com/openai/codex/releases.atom",
+    "Hermes Agent": "https://github.com/NousResearch/hermes-agent/releases.atom",
+    "OpenHands": "https://github.com/All-Hands-AI/OpenHands/releases.atom",
+    "OpenClaw": "https://github.com/openclaw/openclaw/releases.atom",
+    "DeerFlow": "https://github.com/bytedance/deer-flow/releases.atom",
+    "Cline": "https://github.com/cline/cline/releases.atom",
+    "Playwright MCP": "https://github.com/microsoft/playwright-mcp/releases.atom",
 }
 HALAMAN_RESMI = {
     "Anthropic": ("https://www.anthropic.com/news", "https://www.anthropic.com"),
