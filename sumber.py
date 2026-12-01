@@ -145,6 +145,7 @@ FEED_BERITA = {
     "IGN": "https://feeds.ign.com/ign/all",
     "Eurogamer": "https://www.eurogamer.net/feed",
     # Sumber hasil pindai 6 akun TikTok referensi & AI/Cyber/Robotics (Veldan 2026-12-01).
+    "TestingCatalog (Fitur AI)": "https://www.testingcatalog.com/rss/",
     "Simon Willison (AI/LLM)": "https://simonwillison.net/atom/everything/",
     "GitHub Blog": "https://github.blog/feed/",
     "Cloudflare Blog": "https://blog.cloudflare.com/rss/",
